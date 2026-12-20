@@ -1,7 +1,9 @@
-{ lib, stdenvNoCC, pkgs, ... }:
+{ lib, stdenvNoCC, pkgs,
+  pkgs-bambi-lockscreen, ... }:
 
 let
   runtimeDeps = [
+    pkgs-bambi-lockscreen
     pkgs.hypridle
     pkgs.brightnessctl
     pkgs.hyprland-guiutils

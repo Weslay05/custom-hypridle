@@ -1,5 +1,26 @@
 {
   "nodes": {
+    "bambi-lockscreen": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "quickshell": "quickshell"
+      },
+      "locked": {
+        "lastModified": 1797721538,
+        "narHash": "sha256-sm7AxQ5Bx7tfBsiMO/YL3cLePgQAH3f10/wBKdxHpQw=",
+        "owner": "Weslay05",
+        "repo": "bambi-lockscreen",
+        "rev": "d47d770ee1e29f7c12968845d5bf2da38b32a6ce",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Weslay05",
+        "repo": "bambi-lockscreen",
+        "type": "github"
+      }
+    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1797460341,
@@ -16,8 +37,30 @@
         "type": "github"
       }
     },
+    "quickshell": {
+      "inputs": {
+        "nixpkgs": [
+          "bambi-lockscreen",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1792651682,
+        "narHash": "sha256-TiCGqLMpNIy7FERewgfKVluPsLVF96uc6x6xwZnMjdQ=",
+        "owner": "quickshell-mirror",
+        "repo": "quickshell",
+        "rev": "9b0f339b19057f4731bf3b48293307d7ef241671",
+        "type": "github"
+      },
+      "original": {
+        "owner": "quickshell-mirror",
+        "repo": "quickshell",
+        "type": "github"
+      }
+    },
     "root": {
       "inputs": {
+        "bambi-lockscreen": "bambi-lockscreen",
         "nixpkgs": "nixpkgs"
       }
     }
